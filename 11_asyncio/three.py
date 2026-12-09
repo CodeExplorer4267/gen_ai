@@ -1,5 +1,5 @@
 #mix asyncio with threads
-#withour threads what will happen ?
+#without threads what will happen ?
 
 import asyncio 
 import time
